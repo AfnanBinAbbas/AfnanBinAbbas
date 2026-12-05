@@ -103,7 +103,7 @@
 
 ---
 
-## 🔬 Research
+## Research
 
 | Repo | Topic |
 |---|---|

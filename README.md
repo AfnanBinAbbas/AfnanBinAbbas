@@ -33,8 +33,8 @@
 
 [![trophy](https://github-profile-trophy-xi.vercel.app/?username=afnanbinabbas&theme=juicyfresh)](https://github.com/ryo-ma/github-profile-trophy)
 
-- 🔭 I’m currently working on **Scripting**
-- 🌱 I’m currently learning **AI Exploitation**
+- 🔭 I’m currently working on **Air Gapped Network Technologies**
+- 🌱 I’m currently learning **AI Hacking Orchestration**
 - 💬 Ask me about **Offensive, Defensive Security and Purple Teaming**
 - 📫 How to reach me **afnanbabbas@gmail.com**
 
